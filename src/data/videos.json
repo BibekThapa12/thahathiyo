@@ -1491,17 +1491,84 @@
   {
     "slug": "why-people-cheat-even-when-they-love",
     "number": 23,
-    "titleNe": "Why People Cheat Even When They Love",
-    "titleEn": "Why People Cheat Even When They Love",
+    "titleNe": "माया हुँदाहुँदै पनि धोका किन?",
+    "titleEn": "माया हुँदाहुँदै पनि मान्छेले धोका किन दिन्छ? विज्ञान के भन्छ | Why People Cheat Even When They Love",
     "date": "2026-12-04",
     "topic": "science",
     "youtubeId": "KNvpD-mc6fA",
-    "tiktokUrl": "",
-    "instagramUrl": "",
-    "facebookUrl": "",
+    "tiktokUrl": "https://www.tiktok.com/@thahathiyo/video/7715367337699921170",
+    "instagramUrl": "https://www.instagram.com/reel/DghcLTlDopn/",
+    "facebookUrl": "https://www.facebook.com/share/r/1GRGkwFuBL/",
     "description": "\"धोका पनि दिन्छ, अनि भन्छ म तिमीलाई माया गर्छु!\" के यो सम्भव छ? सन् १९८५ को एउटा अध्ययनमा धोका दिने ५६% पुरुष र ३४% महिलाले आफ्नो वैवाहिक जीवन खुसी रहेको बताएका थिए। दिमागका तीन प्रणाली, आफैंभित्र हराएको उत्साहको खोजी, र \"जस्ट फ्रेन्ड\" बाट सुरु हुने चिप्लो ओरालो। तर आकर्षण भावना हो, धोका निर्णय। 👇",
-    "facts": [],
-    "sources": []
+    "facts": [
+      {
+        "ne": "",
+        "en": "In a 1985 study, psychologist Shirley Glass reported that among people having affairs, 56 percent of men and 34 percent of women rated their marriage as happy or very happy."
+      },
+      {
+        "ne": "",
+        "en": "Anthropologist Helen Fisher proposed that humans have three distinct but related brain systems for mating: the sex drive (lust), romantic love (attraction) and deep attachment to a long-term partner."
+      },
+      {
+        "ne": "",
+        "en": "On Fisher's model, a person can feel deep attachment to a long-term partner while feeling romantic attraction to someone else at the same time."
+      },
+      {
+        "ne": "",
+        "en": "Couples therapist Esther Perel says some people who stray are not looking for another person so much as a sense of aliveness, or another version of themselves."
+      },
+      {
+        "ne": "",
+        "en": "Shirley Glass described many affairs as starting between people who were \"just friends\" and sliding gradually down a \"slippery slope\", with secret emotional intimacy as the first warning sign."
+      },
+      {
+        "ne": "",
+        "en": "Glass defined infidelity as any secret sexual, romantic or emotional involvement that violates the commitment to an exclusive relationship."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Promise and Promiscuity, on Shirley Glass's 1985 finding (Psychology Today)",
+        "url": "https://www.psychologytoday.com/us/articles/201207/promise-promiscuity"
+      },
+      {
+        "title": "Shattered Vows: Getting Beyond Betrayal, interview with Dr. Shirley Glass (Psychology Today, reprinted by SurvivingInfidelity)",
+        "url": "https://survivinginfidelity.com/healing_library/confrontation/beyond_betrayal.asp"
+      },
+      {
+        "title": "Not \"Just Friends\", introduction excerpt (Free Press / Barnes & Noble)",
+        "url": "https://valsec.barnesandnoble.com/w/not-just-friends/shirley-p-glass/1100623194"
+      },
+      {
+        "title": "Emotional cheating and walls and windows (The Gottman Institute)",
+        "url": "https://www.gottman.com/blog/emotional-cheating/"
+      },
+      {
+        "title": "'Not Just Friends', Dr. Shirley Glass on emotional infidelity (CBS News)",
+        "url": "https://www.cbsnews.com/news/not-just-friends"
+      },
+      {
+        "title": "Biology of romantic love (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Biology_of_romantic_love"
+      },
+      {
+        "title": "Lust, attraction, and attachment in mammalian reproduction (Human Nature, Fisher 1998)",
+        "url": "https://www.doi.org/10.1023/A:1019888024255"
+      },
+      {
+        "title": "Why people cheat: The psychology of infidelity, Esther Perel (Big Think)",
+        "url": "https://bigthink.com/health/esther-perel-why-people-cheat-the-psychology-of-infidelity/"
+      },
+      {
+        "title": "As Marriage Standards Change, A Therapist Recommends Rethinking Infidelity (NPR)",
+        "url": "https://www.npr.org/2017/12/13/570131890/as-marriage-standards-change-a-therapist-recommends-rethinking-infidelity"
+      },
+      {
+        "title": "Relationship psychologist Esther Perel says there's a simple reason happy people cheat (Mamamia)",
+        "url": "https://mamamia.com.au/why-happy-people-cheat"
+      }
+    ],
+    "descriptionEn": "Can someone cheat and still love their partner? Psychologist Shirley Glass found in 1985 that 56% of men and 34% of women having affairs rated their marriage as happy; Helen Fisher's model separates lust, romantic attraction and attachment; Esther Perel says some people are searching for a lost sense of aliveness; and Glass's \"slippery slope\" shows how \"just friends\" can turn into betrayal. Attraction can happen on its own; cheating is a choice."
   },
   {
     "slug": "why-the-extra-one-rupee",
