@@ -1573,16 +1573,59 @@
   {
     "slug": "why-the-extra-one-rupee",
     "number": 24,
-    "titleNe": "बिहेमा ५०० होइन ५०१ किन? त्यो एक रुपैयाँको असली कारण",
-    "titleEn": "Why the Extra One Rupee?",
+    "titleNe": "पाँच सय होइन, पाँच सय एक",
+    "titleEn": "बिहेमा ५०० होइन ५०१ किन? त्यो एक रुपैयाँको असली कारण | Why the Extra One Rupee?",
     "date": "2026-12-05",
     "topic": "religion",
     "youtubeId": "jPhtY9FccwY",
-    "tiktokUrl": "",
-    "instagramUrl": "",
+    "tiktokUrl": "https://www.tiktok.com/@thahathiyo/video/7715769645776653575",
+    "instagramUrl": "https://www.instagram.com/reel/DgkGl1dyXaU/",
     "facebookUrl": "",
     "description": "बिहेमा, दक्षिणामा, उपहारमा: ५०० होइन ५०१, १००० होइन १००१। त्यो एक रुपैयाँ किन? शून्यमा कुरा सकिन्छ, एकबाट सुरु हुन्छ; धातुको सिक्कालाई लक्ष्मीको रूप मानिन्छ। तर हजुरआमाका अनुसार सबैभन्दा ठूलो कारण: त्यो एक रुपैयाँ उपहार होइन, ऋण हो, ताकि साइनो कहिल्यै शून्यमा नसकियोस्। चितवनको माडी नगरपालिकाले दक्षिणाको सीमा तोक्दा पनि १०० होइन, १०१ तोकेको थियो। 👇",
-    "facts": [],
-    "sources": []
+    "facts": [
+      {
+        "ne": "",
+        "en": "Adding one rupee to a cash gift, so that the amount ends in 1 (101, 501, 1001), is a widespread custom across South Asia, explained by several beliefs rather than by a single scriptural rule."
+      },
+      {
+        "ne": "",
+        "en": "One explanation holds that zero signifies an end and one signifies a new beginning, so a gift should not end in zero."
+      },
+      {
+        "ne": "",
+        "en": "Another explanation holds that the coin is metal, and metal is considered a form of Goddess Lakshmi and a sign of prosperity."
+      },
+      {
+        "ne": "",
+        "en": "Another explanation holds that the extra rupee is a small debt on the receiver, repaid by coming to the giver's own occasions, so that the relationship continues."
+      },
+      {
+        "ne": "",
+        "en": "Another explanation holds that an amount ending in 1 cannot be split into two equal halves, so the blessing stays whole."
+      },
+      {
+        "ne": "",
+        "en": "Madi Municipality in Chitwan set a ceiling of 101 rupees on dakshina (cash gifts at rituals, weddings and feasts) to discourage extravagant gifting."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Madi Municipality puts a 101 rupee ceiling on cash gift (myRepublica)",
+        "url": "https://myrepublica.nagariknetwork.com/news/madi-municipality-puts-a-101-rupee-ceiling-on-cash-gift"
+      },
+      {
+        "title": "7 reasons why Indians add one rupee in money gifting (The Tribune / IANS)",
+        "url": "https://www.tribuneindia.com/news/lifestyle/7-reasons-why-indians-add-one-rupee-in-money-gifting-599818"
+      },
+      {
+        "title": "Curious case of the one rupee: why it's in your shagun envelope (The Quint)",
+        "url": "https://www.thequint.com/news/india/curious-case-of-the-one-rupee-why-its-in-your-shagun-envelope"
+      },
+      {
+        "title": "Why Rs 1 coin is added to wedding envelopes (Asianet Newsable)",
+        "url": "https://newsable.asianetnews.com/lifestyle/why-rs-1-coin-is-added-to-wedding-envelopes-rkk-eai-sa153d"
+      }
+    ],
+    "descriptionEn": "Why do so many families give 501 instead of 500? Popular beliefs say an amount ending in zero means an end while one means a new beginning, the metal coin stands for Goddess Lakshmi, and the extra rupee is a small debt the receiver repays by coming to the giver's own celebrations, so the relationship never ends at zero. These are beliefs, not a scriptural rule. Even Madi Municipality in Chitwan set its dakshina ceiling at 101 rupees, not 100."
   }
 ]
