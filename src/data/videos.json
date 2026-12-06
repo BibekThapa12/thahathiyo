@@ -1389,17 +1389,104 @@
   {
     "slug": "video-bdmjjyqscpw",
     "number": 22,
-    "titleNe": "सगरमाथा भन्दा सानाे हिमाल तर अहिले सम्म याे हिमाल कसैले चढ्न सकेकाे छैन",
-    "titleEn": "",
+    "titleNe": "माछापुच्छ्रे: चढ्न नदिइने हिमाल",
+    "titleEn": "माछापुच्छ्रे किन कसैले चढेनन्? टुप्पोभन्दा ४६ मिटर तलबाट फर्किए | Why No One Climbs Machhapuchhre",
     "date": "2026-12-03",
     "topic": "history",
     "youtubeId": "bDMJJyqScpw",
-    "tiktokUrl": "",
-    "instagramUrl": "",
-    "facebookUrl": "",
+    "tiktokUrl": "https://www.tiktok.com/@thahathiyo/video/7715025799207783688",
+    "instagramUrl": "https://www.instagram.com/reel/DgfbZj7FOxE/",
+    "facebookUrl": "https://www.facebook.com/share/r/1FRK2e6FhT/",
     "description": "सगरमाथाभन्दा झन्डै २ किलोमिटर होचो, तर माछापुच्छ्रेको चुचुरोमा आजसम्म कोही पुगेको पुष्टि भएको छैन। सन् १९५७ मा नोयस र कक्स चुचुरोभन्दा जम्मा करिब ४६ मिटर (१५० फिट) तलबाट फर्किए। बरफ, मौसम, कि वाचा? अनि किन यो हिमाल चढ्न नसकिने होइन, चढ्न नदिइने हिमाल हो? 👇",
-    "facts": [],
-    "sources": []
+    "facts": [
+      {
+        "ne": "",
+        "en": "Machhapuchhre is 6,993 m high, about 1,856 m lower than Mount Everest (8,849 m)."
+      },
+      {
+        "ne": "",
+        "en": "Its name means \"fishtail\" in Nepali because its twin summit looks like the tail of a fish."
+      },
+      {
+        "ne": "",
+        "en": "The only officially recorded attempt was a 1957 British expedition led by Lieutenant Colonel Jimmy Roberts, with Wilfrid Noyce, David Cox, Charles Wylie and Roger Chorley."
+      },
+      {
+        "ne": "",
+        "en": "In his Alpine Journal report Noyce wrote that he and Cox turned back \"less than 150 ft vertically\" below the top, about 46 m."
+      },
+      {
+        "ne": "",
+        "en": "Many websites say \"150 metres\", but the expedition reports say 150 feet."
+      },
+      {
+        "ne": "",
+        "en": "The often-quoted stopping altitude of 6,947 m is a later estimate; Noyce's report gives no altitude for the point where they stopped."
+      },
+      {
+        "ne": "",
+        "en": "Noyce describes four polished ribs of ice below the top, snow starting to fall, and slow step-cutting before they decided to descend."
+      },
+      {
+        "ne": "",
+        "en": "Noyce wrote that the mountain's goddess drew a line just below the top, and that they should leave her to her privacy."
+      },
+      {
+        "ne": "",
+        "en": "Some sources say the climbers had promised not to stand on the summit, but Noyce's own report does not describe such a promise."
+      },
+      {
+        "ne": "",
+        "en": "New Zealand climber Bill Denz is rumoured to have climbed it secretly in the early 1980s, but the ascent has never been confirmed."
+      },
+      {
+        "ne": "",
+        "en": "The mountain is sacred to many local Gurungs and is believed to be a home of the god Shiva."
+      },
+      {
+        "ne": "",
+        "en": "Gurungs call the mountain \"Katasun Kliko\" (कतासुँ क्लिको)."
+      },
+      {
+        "ne": "",
+        "en": "Jimmy Roberts is said to have persuaded the Nepal government to keep the mountain closed, and no climbing permit has been issued since."
+      },
+      {
+        "ne": "",
+        "en": "The local government elected in 2017 passed a resolution asking for the ban to be lifted, and the one elected in 2022 also supported opening it."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Climbing the Fish's Tail, Alpine Journal 1957 (Wilfrid Noyce)",
+        "url": "https://www.alpinejournal.org.uk/Contents/Contents_1957_files/AJ62%201957%20113-120%20Noyce%20Fish's%20Tail.pdf"
+      },
+      {
+        "title": "British Machhapuchare 1957 (Mount Everest Foundation)",
+        "url": "https://mef.org.uk/expeditions/british-machhapuchare-1957"
+      },
+      {
+        "title": "Climbing the Fish's Tail, review (American Alpine Journal)",
+        "url": "https://publications.americanalpineclub.org/articles/12196017600"
+      },
+      {
+        "title": "To open Machapuchre for mountaineering or not (Nepali Times)",
+        "url": "https://nepalitimes.com/to-open-machapuchre-for-mountaineering-or-not"
+      },
+      {
+        "title": "Mountains Climbed Just Once, or Not At All (ExplorersWeb)",
+        "url": "https://explorersweb.com/2021/11/18/mountains-climbed-just-once-or-not-at-all/"
+      },
+      {
+        "title": "Machhapuchhre 1957 N Ridge expedition record (Himalayan Database)",
+        "url": "https://himalayan-database.climbing-history.org/expedition/MACH57101/1957"
+      },
+      {
+        "title": "Machapuchare (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Machapuchare"
+      }
+    ],
+    "descriptionEn": "Machhapuchhre (6,993 m) has never been officially summited. In 1957 Wilfrid Noyce and David Cox turned back less than 150 feet below the top, and the mountain, sacred to many local Gurungs and believed to be a home of Shiva, has been closed to climbing ever since. Scenes of 1957 are animated reconstructions."
   },
   {
     "slug": "why-people-cheat-even-when-they-love",
