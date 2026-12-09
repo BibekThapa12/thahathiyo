@@ -1631,17 +1631,84 @@
   {
     "slug": "what-if-earth-stopped-spinning-for-5-seconds",
     "number": 25,
-    "titleNe": "पृथ्वी ५ सेकेन्ड रोकियो भने के हुन्छ?",
-    "titleEn": "What If Earth Stopped Spinning for 5 Seconds?",
+    "titleNe": "पृथ्वी ५ सेकेन्ड रोकियो भने?",
+    "titleEn": "पृथ्वी ५ सेकेन्ड रोकियो भने के हुन्छ? चिया कता उड्छ? | What If Earth Stopped Spinning for 5 Seconds?",
     "date": "2026-12-06",
     "topic": "science",
     "youtubeId": "2pe053_pZng",
-    "tiktokUrl": "",
-    "instagramUrl": "",
-    "facebookUrl": "",
+    "tiktokUrl": "https://www.tiktok.com/@thahathiyo/video/7716163367576046855",
+    "instagramUrl": "https://www.instagram.com/reel/Dgm1GquyX4q/",
+    "facebookUrl": "https://www.facebook.com/share/r/19yCXwbzda/",
     "description": "काठमाडौं अहिले पनि पृथ्वीसँगै घण्टाको करिब १,४८० किलोमिटर पूर्वतिर घुमिरहेको छ, आवाजभन्दा छिटो। पृथ्वी अचानक रोकियो भने जमिन रोकिन्छ, तर तपाईं, तपाईंको चिया, हावा र पानी रोकिँदैनन्। अनि पाँच सेकेन्ड? त्यसले फरक पार्दैन, किनकि विनाश रोकिने झट्कामै हुन्छ। यो काल्पनिक प्रयोग हो; पृथ्वीलाई रोक्ने कुनै प्राकृतिक शक्ति छैन। 👇",
-    "facts": [],
-    "sources": []
+    "facts": [
+      {
+        "ne": "",
+        "en": "Earth's rotation carries a point on the equator eastward at about 1,674 km/h, and the speed at any latitude is the equatorial speed multiplied by the cosine of the latitude, falling to zero at the poles."
+      },
+      {
+        "ne": "",
+        "en": "Kathmandu lies at about 27.7° north, so the rotation carries it eastward at roughly 1,480 km/h (calculated: 1,674.7 × cos 27.7°)."
+      },
+      {
+        "ne": "",
+        "en": "The speed of sound in air at 20 °C is about 343 m/s, or about 1,235 km/h, so Kathmandu's rotation speed is faster than sound."
+      },
+      {
+        "ne": "",
+        "en": "We don't feel Earth's spin because it is smooth and steady, like passengers in a car moving at a constant speed on a straight road."
+      },
+      {
+        "ne": "",
+        "en": "If Earth stopped spinning all at once, everything on its surface would keep moving eastward and be launched sideways, including people, houses and trees."
+      },
+      {
+        "ne": "",
+        "en": "In a sudden stop the atmosphere would keep moving at about 1,100 mph at the equator, and land would be wiped clean of anything not attached to bedrock."
+      },
+      {
+        "ne": "",
+        "en": "The air, the water and even rocks would keep moving at the old rotation speed, while a slow stop over a very long time would not have this effect."
+      },
+      {
+        "ne": "",
+        "en": "No natural force is expected to stop Earth from spinning, so this is only a thought experiment."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Earth's rotation (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Earth%27s_rotation"
+      },
+      {
+        "title": "Kathmandu (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Kathmandu"
+      },
+      {
+        "title": "Speed of sound (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_sound"
+      },
+      {
+        "title": "The Speed of Earth's Rotation Is 1,000 Miles Per Hour, Here's Why We Don't Feel a Thing (Discover Magazine)",
+        "url": "https://www.discovermagazine.com/the-speed-of-earths-rotation-is-1-000-miles-per-hour-heres-why-we-dont-feel-47888"
+      },
+      {
+        "title": "What Would Happen If the Earth Stopped Spinning? (Discover Magazine)",
+        "url": "https://discovermagazine.com/planet-earth/what-would-happen-if-the-earth-stopped-spinning"
+      },
+      {
+        "title": "What would happen if Earth stopped spinning? (Astronomy)",
+        "url": "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/"
+      },
+      {
+        "title": "What would happen if Earth suddenly stopped spinning? (Space.com / Live Science)",
+        "url": "https://www.space.com/what-if-earth-stopped-spinning.html"
+      },
+      {
+        "title": "If the Earth stopped rotating on its axis, what would happen? (Smithsonian National Air and Space Museum)",
+        "url": "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen"
+      }
+    ],
+    "descriptionEn": "Kathmandu is carried east by Earth's spin at roughly 1,480 km/h, faster than the speed of sound, and we don't feel it because the motion is smooth and steady. If the planet stopped all at once, the ground would stop but the air, the water and everything not attached to bedrock would keep moving east at that speed. The five seconds don't matter: the damage comes from the sudden stop itself. Only near the poles, where the spin speed is almost zero, would there be no jolt. This is a thought experiment; no natural force is expected to stop Earth."
   },
   {
     "slug": "why-no-weddings-in-poush",
